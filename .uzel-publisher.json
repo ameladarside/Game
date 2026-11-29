@@ -1,5 +1,6 @@
 {
   "app": "uzel-static-v1",
   "repo": 1476485055,
-  "dest": ""
+  "dest": "",
+  "worker": "game"
 }

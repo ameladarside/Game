@@ -1,0 +1,9 @@
+// Uzel build 2026-11-29T10:19:11.200Z
+{
+  "name": "game",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./game"
+  }
+}
